@@ -262,3 +262,35 @@ if (data.value.includes("BC")) {
 ```
 
 ### Geef me het gemiddelde
+Terug naar de `splitStringCalcAverage(functie)`.  
+Wat deze functie doet is 2 functies aanroepen, de `splitStringCalcAverage()` en de `average()`.
+  
+**Split de string**  
+Wat doet mijn `splitStringCalcAverage()` functie?  
+Voordat de string hier kan komen is hij al gecheckt of hij een `-` bevat.
+```javascript
+// de functie die een parameter kan meekrijgen.
+function splitStringCalcAverage(data) {
+    // hier split ik de string en stop ik hem in "splittedString".
+    var splittedString = data.split("-")
+
+    // Nu hij gesplit is geef ik de gesplitte strings door aan de "average()" functie
+    return average(splittedString[0], splittedString[1])
+}
+```
+
+### Average sum
+Ik heb een functie gemaakt die het gemiddelde berekent, als hij 2 waarde meekrijgt.
+
+```javascript
+// Functie average krijgt "a" en "b" mee als parameters
+function average(a, b) {
+    // Ik forceer de strings naar numbers met de *1
+    // Hij berekent het gemiddelde en returnt deze weer terug.
+    return Math.round((a*1 + b*1) /2);
+}
+```
+
+
+## Dat was het!
+Dit was de data cleaning die ik heb gemaakt, deze kan wel en zal zeker nog aangepast worden. Ik vond het wel lastig om op deze manier te denken omdat ik niet echt functional programming gewend ben. Maar heb we het gevoel dat ik iets leuks gemaakt heb.
