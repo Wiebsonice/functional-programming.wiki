@@ -115,7 +115,7 @@ function clearDateString(data) {
 ```
 
 
-### maar de strings moeten nu nog schoon!
+### Maar de strings moeten nu nog schoon!
 We hebben nu vast gesteld of de waarde eeuw of voor en na christus is, nu moeten we nog de rare tekens weg halen. Ik haal hier aan de hand van een array de caracters die ik in een array gezet heb weg.
 ```javascript
 function clearDateString(data) {
@@ -136,6 +136,30 @@ function clearDateString(data) {
     return data
 }
 ```
+  
+### Hoe zit het dan met de materialen?
+Omdat er verschillende soorten ijzer gebruikt zijn heb ik die gelijk getrokken met een functie geschreven die deze data schoon maakt.
+
+```javascript
+function clearMedium(data) {
+    // Data naar lowercase
+    data.value = data.value.toLowerCase();
+
+    // Array met woorden die ik ga gebruiken als categorieen.
+    var replaceArr = ["ijzer","hout","brons","aarde", "klei", "koper", "goud", "papier"]
+
+    // Een loop over de replaceArr heen
+    replaceArr.forEach(el => {
+        // Als het item uit de array in de data zit,
+        if (data.value.includes(el)) {
+            // maak de data dan de catagorie die gevonden is.
+            data.value = el
+        }
+    })
+    return data
+}
+```
+Dus als een object als data "ijzerdraad" had, word dit aangepast naar "ijzer".
 
 # Dat was het!
 Nu is de data schoon en kunnen we er allerlei berekeningen mee gaan uitvoeren! Lees dat hier: [Calculating data](https://github.com/Wiebsonice/functional-programming/wiki/Calculating-data)
