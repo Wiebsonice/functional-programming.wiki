@@ -39,4 +39,8 @@ Donderdag stond in het beeld van het opschonen van data. Ik heb vandaag de hele 
 Welke data heb ik binnen gehaald, en hoe ga ik deze opschonen? Dit heb ik allemaal gedocumenteerd op de volgende pagina [Data Cleaning](https://github.com/Wiebsonice/functional-programming/wiki/Cleaning-data).
 
 ## Vrijdag | 8 November
-Hierrrr
+Vrijdag stond in het beeld van feedback gesprekken. Ik heb feedback op mijn functionele code gekregen. Zo moet ik de volgende dingen aanpassen:  
+- Opschonen met een array in plaats van if statements.
+- Concept uitleggen welke ik ga uitwerken.
+
+Na het gesprek ben ik naar mijn werk gegaan, dus op naar week 2.
