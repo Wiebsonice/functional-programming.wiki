@@ -37,7 +37,18 @@ function splitStringCalcAverage(data) {
 ```
 
 ### Gemiddelde jaar uit een eeuw waarde
-Omdat een eeuw een iets andere berekening nodig heeft heb ik een andere functie geschreven
+Omdat een eeuw een iets andere berekening nodig heeft heb ik een andere functie geschreven.
+
+```javascript
+function centuryAverageSplitCalc(data) {
+    // Split de eeuw string
+    var splittedString = data.split("-")
+
+    // omdat het eeuw is doe ik de berekening - 1, en om er een jaar van te maken voeg ik 50 toe om het middelste te pakken.
+    return average(splittedString[0], splittedString[1]) - 1 + "50"
+}
+```
+
 ### Average sum
 Ik heb een functie gemaakt die het gemiddelde berekent, als hij 2 waarde meekrijgt.
 
@@ -45,10 +56,13 @@ Ik heb een functie gemaakt die het gemiddelde berekent, als hij 2 waarde meekrij
 // Functie average krijgt "a" en "b" mee als parameters
 function average(a, b) {
     // Ik forceer de strings naar numbers met de *1
-    // Hij berekent het gemiddelde en returnt deze weer terug.
+    // Hij berekent het gemiddelde en returnd deze weer terug.
     return Math.round((a*1 + b*1) /2);
 }
 ```
 
 
-#
+# Klaar om te gebruiken toch?
+Nee helaas niet, de data is wel een soort van schoon, maar ik heb besloten om het voorbeeld code stuk van d3 te gebruiken als basis. Om dat ik een statische visualisatie maak is het makkelijk om een aangepaste data array te maken voor de statische functie. Deze waarde kan ik dan dus gemakkelijk meegeven in de functie die mijn visualisatie gaat maken. Maarrrr, hoe hervorm ik deze data?  
+  
+ lees dat hier: [Reshaping data](https://github.com/Wiebsonice/functional-programming/wiki/Reshaping-data)
