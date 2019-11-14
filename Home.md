@@ -1,5 +1,7 @@
 ## Welkom op de functional-programming wiki van de NVMW Beelden data visualisatie!
-De wiki is als volgt ingedeeld. Elke week heb ik een recap geschreven over de week, ingedeeld per dag. Daarin vertel ik wat er gedaan is en waar er meer te lezen valt over de onderwerpen die behandeld zijn die dagen. Ik heb belangrijke features of interessante dingen die ik geleerd heb ook gedocumenteerd in de wiki onder Documentatie. 
+De wiki is als volgt ingedeeld. Elke week heb ik een recap geschreven over de week, ingedeeld per dag. Daarin vertel ik wat er gedaan is en waar er meer te lezen valt over de onderwerpen die behandeld zijn die dagen. Ik heb belangrijke features of interessante dingen die ik geleerd heb ook gedocumenteerd in de wiki onder Documentatie.
+
+![Chart](https://github.com/Wiebsonice/functional-programming/blob/master/wiki-assets/chart.png) 
 
 ### Weekoverzichten
 * [Week 1](https://github.com/Wiebsonice/functional-programming/wiki/Weekoverzicht---Week-1)
