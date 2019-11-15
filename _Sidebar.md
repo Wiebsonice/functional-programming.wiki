@@ -4,7 +4,7 @@
 ### Documentatie
 * [Cleaning data v1](https://github.com/Wiebsonice/functional-programming/wiki/Cleaning-data-v1)
 * [SparQl querry](https://github.com/Wiebsonice/functional-programming/wiki/SparQl-querry)
-* [Functional programming](https://github.com/Wiebsonice/functional-programming/wiki/Functional-VS-Object-oriented)
+* [Functional programming](https://github.com/Wiebsonice/functional-programming/wiki/Functional-Programming)
 * [D3](https://github.com/Wiebsonice/functional-programming/wiki/D3)
 
 ### Cleaning data v2
