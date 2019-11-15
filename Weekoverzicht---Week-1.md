@@ -43,4 +43,4 @@ Vrijdag stond in het beeld van feedback gesprekken. Ik heb feedback op mijn func
 - Opschonen met een array in plaats van if statements.
 - Concept uitleggen welke ik ga uitwerken.
 
-Na het gesprek ben ik naar mijn werk gegaan, dus op naar week 2.
+Na het gesprek ben ik naar mijn werk gegaan, dus op naar [week 2](https://github.com/Wiebsonice/functional-programming/wiki/Weekoverzicht---Week-2).
