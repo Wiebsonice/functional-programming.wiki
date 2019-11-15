@@ -36,7 +36,7 @@ Omdat ik eerst lokaal mijn data wil opschonen heb ik met hulp van [Kris Kuiper](
 Donderdag stond in het beeld van het opschonen van data. Ik heb vandaag de hele dag geweid aan het opschonen van de jaartallen. Dit is aardig gelukt en volgensmij ook redelijk functioneel gedaan door mij, ik had daar alleen echt geen ervaring mee, dus dat viel wel mee!
 
 ### Data opschonen!
-Welke data heb ik binnen gehaald, en hoe ga ik deze opschonen? Dit heb ik allemaal gedocumenteerd op de volgende pagina [Data Cleaning](https://github.com/Wiebsonice/functional-programming/wiki/Cleaning-data).
+Welke data heb ik binnen gehaald, en hoe ga ik deze opschonen? Dit heb ik allemaal gedocumenteerd op de volgende pagina [Data Cleaning](https://github.com/Wiebsonice/functional-programming/wiki/Cleaning-data-v1).
 
 ## Vrijdag | 8 November
 Vrijdag stond in het beeld van feedback gesprekken. Ik heb feedback op mijn functionele code gekregen. Zo moet ik de volgende dingen aanpassen:  
