@@ -12,5 +12,7 @@ console.log(calculate(150));
 ```
 
 # Maar wat is het in mijn ogen?
-Functioneel programeren is programmeren op een manier waarbij elke functie een herbruikbare functie heeft. Op moment dat je een average wil berekenen kun je dit doen door een berekening in een functie te plaatsen of een globale functie te schrijven die je telkens kan gebruiken. Door gebruik van high order functions kun je dus allerlij functies aanroepen door in de return telkens een andere functie aan te roepen met de bewerkte data uit de huidige functie. Hoe ik dit heb toegepast is te lezen op: [Cleaning Data](https://github.com/Wiebsonice/functional-programming/wiki/Cleaning-data)
+Functioneel programeren is programmeren op een manier waarbij elke functie een herbruikbare functie heeft. Op moment dat je een average wil berekenen kun je dit doen door een berekening in een functie te plaatsen of een globale functie te schrijven die je telkens kan gebruiken. Door gebruik van high order functions kun je dus allerlij functies aanroepen door in de return telkens een andere functie aan te roepen met de bewerkte data uit de huidige functie.  
+  
+ Hoe ik dit heb toegepast is te lezen op: [Cleaning Data](https://github.com/Wiebsonice/functional-programming/wiki/Cleaning-data-v1), of in de vernieuwde [Cleaning data v2](https://github.com/Wiebsonice/functional-programming/wiki/Cleaning-data-v2) documentatie.
 
