@@ -14,6 +14,7 @@ De wiki is als volgt ingedeeld. Elke week heb ik een recap geschreven over de we
 * [D3](https://github.com/Wiebsonice/functional-programming/wiki/D3)
 
 ### Cleaning data v2
+Hier is het vernieuwde cleaning patroon beschreven
 * [Cleaning data v2](https://github.com/Wiebsonice/functional-programming/wiki/Cleaning-data-v2)
   * [Cleaning data object](https://github.com/Wiebsonice/functional-programming/wiki/Cleaning-data-object)
   * [Calculating data](https://github.com/Wiebsonice/functional-programming/wiki/Calculating-data)
